@@ -1,0 +1,278 @@
+/* ========================================================= */
+/* DOCTOR SIDEBAR STYLING - HEALTHCONNECT AI DESIGN SYSTEM    */
+/* ========================================================= */
+
+.hc-doctor-sidebar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  width: 260px;
+  height: 100vh;
+  box-sizing: border-box;
+  background: #ffffff !important;
+  border-right: 1px solid #E2E8F0 !important;
+  display: flex;
+  flex-direction: column;
+  z-index: 90;
+  padding: 20px 14px 16px !important;
+  overflow: hidden;
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  transition: transform 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* 1. BRAND ZONE (TOP - FIXED) */
+.hc-doctor-sidebar .sidebar-brand-zone {
+  flex-shrink: 0;
+  padding-bottom: 14px;
+  margin-bottom: 10px;
+  border-bottom: 1px solid #E2E8F0;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 6px;
+}
+
+.sidebar-brand-zone a {
+  text-decoration: none;
+  display: block;
+}
+
+.doctor-portal-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: rgba(7, 133, 141, 0.08);
+  color: #07858D;
+  padding: 3px 10px;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-top: 4px;
+  border: 1px solid rgba(7, 133, 141, 0.18);
+}
+
+/* 2. NAVIGATION LIST (SCROLLABLE INDEPENDENTLY) */
+.hc-doctor-sidebar .sidebar-nav-list {
+  flex: 1 1 auto;
+  min-height: 0;
+  overflow-y: auto;
+  overflow-x: hidden;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  padding-right: 4px;
+  scrollbar-width: thin;
+  scrollbar-color: rgba(7, 133, 141, 0.2) transparent;
+}
+
+.hc-doctor-sidebar .sidebar-nav-list::-webkit-scrollbar {
+  width: 4px;
+}
+
+.hc-doctor-sidebar .sidebar-nav-list::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.hc-doctor-sidebar .sidebar-nav-list::-webkit-scrollbar-thumb {
+  background: rgba(7, 133, 141, 0.2);
+  border-radius: 999px;
+}
+
+.hc-doctor-sidebar .nav-section-label {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: #94A3B8;
+  margin: 12px 10px 4px;
+  text-transform: uppercase;
+}
+
+.hc-doctor-sidebar .sidebar-link {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  height: 38px;
+  padding: 0 12px;
+  border-radius: 10px;
+  font-size: 13.5px;
+  font-weight: 600;
+  color: #475569;
+  text-decoration: none;
+  transition: all 0.15s ease-in-out;
+  white-space: nowrap;
+  box-sizing: border-box;
+}
+
+.hc-doctor-sidebar .sidebar-link:hover {
+  background: #F1F5F9;
+  color: #172033;
+}
+
+.hc-doctor-sidebar .sidebar-link.active {
+  background: #EBF8F9 !important;
+  color: #07858D !important;
+  font-weight: 700;
+  border-left: 3px solid #07858D;
+}
+
+/* 3. PROFILE & LOGOUT FOOTER (BOTTOM - FIXED, NEVER OVERLAPS) */
+.hc-doctor-sidebar .sidebar-footer {
+  flex-shrink: 0;
+  margin-top: auto;
+  padding-top: 12px;
+  border-top: 1px solid #E2E8F0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  background: #ffffff;
+}
+
+.sidebar-profile-card.doctor-card-accent {
+  background: #F8FAFC !important;
+  border: 1px solid #E2E8F0 !important;
+  padding: 8px 10px !important;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.sidebar-user-avatar.doctor-avatar-accent {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: #07858D !important;
+  color: #ffffff !important;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.sidebar-user-info {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  flex: 1;
+}
+
+.sidebar-user-name {
+  font-size: 12.5px;
+  font-weight: 700;
+  color: #172033;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  line-height: 1.2;
+}
+
+.sidebar-role-badge.doctor-badge {
+  background: rgba(7, 133, 141, 0.1) !important;
+  color: #07858D !important;
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  font-size: 10px !important;
+  font-weight: 700 !important;
+  padding: 2px 6px !important;
+  border-radius: 5px !important;
+  width: fit-content;
+  margin-top: 2px;
+}
+
+.sidebar-logout-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  height: 36px;
+  padding: 0 12px;
+  border: 1px solid #E2E8F0;
+  border-radius: 8px;
+  background: #ffffff;
+  color: #475569;
+  font-size: 12.5px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.15s ease;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.sidebar-logout-btn:hover {
+  color: #DC2626;
+  border-color: #FECACA;
+  background: #FEF2F2;
+}
+
+/* 4. MOBILE TOPBAR & BACKDROP */
+.hc-mobile-topbar {
+  display: none;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 16px;
+  background: #ffffff;
+  border-bottom: 1px solid #E2E8F0;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 56px;
+  z-index: 85;
+  box-sizing: border-box;
+}
+
+.mobile-brand {
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+}
+
+.mobile-toggle-btn {
+  border: 1px solid #E2E8F0;
+  background: #ffffff;
+  color: #172033;
+  border-radius: 8px;
+  padding: 6px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hc-sidebar-backdrop {
+  display: none;
+}
+
+/* 5. RESPONSIVE MOBILE DRAWER */
+@media (max-width: 900px) {
+  .hc-mobile-topbar {
+    display: flex;
+  }
+
+  .hc-doctor-sidebar {
+    transform: translateX(-100%);
+    box-shadow: 0 0 25px rgba(0, 0, 0, 0.15);
+    z-index: 100;
+    max-width: calc(100vw - 32px);
+  }
+
+  .hc-doctor-sidebar.open {
+    transform: translateX(0);
+  }
+
+  .hc-sidebar-backdrop {
+    display: block;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(23, 32, 51, 0.45);
+    backdrop-filter: blur(4px);
+    z-index: 95;
+  }
+}

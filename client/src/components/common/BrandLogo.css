@@ -1,0 +1,154 @@
+.hc-brand-logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  font-family: var(--hc-font-sans, Inter, sans-serif);
+  user-select: none;
+}
+
+.hc-logo-mark {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.hc-brand-logo.small .hc-logo-mark svg {
+  width: 28px;
+  height: 28px;
+}
+
+.hc-brand-logo.default .hc-logo-mark svg {
+  width: 36px;
+  height: 36px;
+}
+
+.hc-brand-logo.large .hc-logo-mark svg {
+  width: 44px;
+  height: 44px;
+}
+
+/* SVG Stylings */
+.hc-logo-bg {
+  fill: #172033;
+  transition: fill var(--hc-transition-fast, 150ms);
+}
+
+.hc-logo-pathway {
+  stroke: #07858D;
+}
+
+.hc-logo-diagonal {
+  stroke: rgba(7, 133, 141, 0.4);
+}
+
+.hc-logo-core {
+  fill: #07858D;
+}
+
+.hc-logo-node {
+  fill: #10B981;
+}
+
+.hc-logo-node.top {
+  fill: #0EA5E9;
+}
+
+.hc-logo-node.right {
+  fill: #10B981;
+}
+
+.hc-logo-node.bottom {
+  fill: #07858D;
+}
+
+.hc-logo-node.left {
+  fill: #F59E0B;
+}
+
+/* Wordmark Text */
+.hc-logo-text {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.15;
+}
+
+.hc-logo-wordmark {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.hc-logo-primary {
+  font-size: 17px;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  color: #172033;
+  white-space: nowrap;
+}
+
+.hc-brand-logo.small .hc-logo-primary {
+  font-size: 15px;
+}
+
+.hc-brand-logo.large .hc-logo-primary {
+  font-size: 21px;
+}
+
+.hc-logo-ai-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1px 5px;
+  background: #07858D;
+  color: #ffffff;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.05em;
+  border-radius: 5px;
+  text-transform: uppercase;
+  box-shadow: 0 1px 4px rgba(7, 133, 141, 0.35);
+}
+
+.hc-logo-tagline {
+  font-size: 10.5px;
+  font-weight: 600;
+  color: #64748B;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  margin-top: 1px;
+}
+
+/* Light theme on dark backgrounds */
+.hc-brand-logo.light .hc-logo-primary {
+  color: #ffffff;
+}
+
+.hc-brand-logo.light .hc-logo-tagline {
+  color: #94A3B8;
+}
+
+.hc-brand-logo.light .hc-logo-bg {
+  fill: rgba(255, 255, 255, 0.1);
+}
+
+@media (max-width: 480px) {
+  .hc-brand-logo.default {
+    gap: 7px;
+  }
+
+  .hc-brand-logo.default .hc-logo-mark svg {
+    width: 28px;
+    height: 28px;
+  }
+
+  .hc-brand-logo.default .hc-logo-primary {
+    font-size: 14.5px;
+  }
+
+  .hc-brand-logo.default .hc-logo-ai-badge {
+    font-size: 9px;
+    padding: 1px 4px;
+  }
+}

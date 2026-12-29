@@ -1,0 +1,12 @@
+{
+  "watch": ["server.js", "config", "controllers", "middleware", "routes", "services", "utils"],
+  "ignore": [
+    "uploads/*",
+    "uploads/**/*",
+    "scripts/*",
+    "node_modules/*",
+    "*.log",
+    "*.tmp"
+  ],
+  "ext": "js,json"
+}

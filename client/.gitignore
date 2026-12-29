@@ -1,0 +1,33 @@
+# Environment variables
+.env
+.env.*
+!.env.example
+!.env.production.example
+
+# Dependencies
+node_modules/
+
+# Build output
+client/dist/
+dist/
+build/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Playwright
+client/test-results/
+client/playwright-report/
+
+# IDE and local tools
+.vscode/
+.idea/
+.agents/
+.claude/
+.cursor/
+.devin/
+
+# Temporary files
+scratch/
+.DS_Store

@@ -1,0 +1,1017 @@
+/* Ambulance Booking Page Styling */
+
+.amb-booking-page {
+  width: min(1180px, calc(100% - 40px));
+  margin: 0 auto;
+  padding: 24px 0 64px;
+  color: #172b4d;
+  text-align: left;
+}
+
+/* Top Navigation Bar */
+.amb-top-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 20px;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.amb-back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: #52647a;
+  font-size: 0.92rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: color 0.15s ease;
+}
+
+.amb-back-link:hover {
+  color: #087f8c;
+}
+
+.amb-top-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.amb-top-track-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 14px;
+  border-radius: 8px;
+  background: #e3f5f5;
+  color: #087f8c;
+  font-size: 0.88rem;
+  font-weight: 650;
+  text-decoration: none;
+  border: 1px solid #b7dadd;
+  transition: all 0.15s ease;
+}
+
+.amb-top-track-link:hover {
+  background: #087f8c;
+  color: #ffffff;
+}
+
+.amb-top-call-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 7px 14px;
+  border-radius: 8px;
+  background: #fee2e2;
+  color: #b42318;
+  font-size: 0.88rem;
+  font-weight: 650;
+  text-decoration: none;
+  border: 1px solid #fecaca;
+  transition: background 0.2s, transform 0.15s;
+}
+
+.amb-top-call-btn:hover {
+  background: #fca5a5;
+  transform: translateY(-1px);
+}
+
+/* Hero Section */
+.amb-hero {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  padding: 28px 32px;
+  margin-bottom: 24px;
+  border: 1px solid #fed7d7;
+  border-radius: 20px;
+  background: linear-gradient(130deg, #fff5f5 0%, #ffffff 80%);
+  box-shadow: 0 4px 20px rgb(180 35 24 / 4%);
+}
+
+.amb-hero-icon {
+  display: grid;
+  flex-shrink: 0;
+  width: 64px;
+  height: 64px;
+  place-items: center;
+  border-radius: 18px;
+  background: #fee2e2;
+  color: #b42318;
+}
+
+.amb-hero-tag {
+  color: #b42318;
+  font-size: 0.74rem;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+}
+
+.amb-hero h1 {
+  margin: 6px 0 8px;
+  font-size: clamp(1.65rem, 3.8vw, 2.2rem);
+  letter-spacing: -0.03em;
+  color: #111827;
+  text-align: left;
+}
+
+.amb-hero p {
+  max-width: 740px;
+  margin: 0;
+  color: #64748b;
+  font-size: 0.96rem;
+  line-height: 1.6;
+}
+
+/* Alerts */
+.amb-alert {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 16px 20px;
+  margin-bottom: 22px;
+  border-radius: 14px;
+  font-size: 0.92rem;
+  line-height: 1.55;
+  flex-wrap: wrap;
+}
+
+.amb-alert-content {
+  flex: 1 1 180px;
+  min-width: 0;
+}
+
+.amb-alert-content strong {
+  display: block;
+  font-size: 0.95rem;
+  margin-bottom: 4px;
+}
+
+.amb-alert-content p {
+  margin: 0;
+}
+
+.amb-alert-error {
+  border: 1px solid #fecaca;
+  background: #fff1f2;
+  color: #991b1b;
+}
+
+.amb-alert-call-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 14px;
+  border-radius: 8px;
+  background: #b42318;
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 0.85rem;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.amb-alert-success {
+  border: 1px solid #a7e3cf;
+  background: #ecfdf5;
+  color: #065f46;
+}
+
+.amb-track-now-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 18px;
+  border: none;
+  border-radius: 10px;
+  background: #087f8c;
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: background 0.15s, transform 0.15s;
+}
+
+.amb-track-now-btn:hover {
+  background: #066772;
+  transform: translateY(-1px);
+}
+
+/* Main Layout */
+.amb-main-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.7fr) minmax(0, 0.9fr);
+  align-items: start;
+  gap: 24px;
+}
+
+.amb-left-col,
+.amb-right-col,
+.amb-hero-content,
+.amb-emergency-selector-box,
+.amb-missing-request-warning > div {
+  min-width: 0;
+  max-width: 100%;
+}
+
+/* Card Container */
+.amb-card,
+.amb-side-card {
+  border: 1px solid #e2e8f0;
+  border-radius: 18px;
+  background: #ffffff;
+  box-shadow: 0 4px 18px rgb(15 23 42 / 4%);
+  min-width: 0;
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
+.amb-card {
+  padding: 26px;
+  margin-bottom: 24px;
+}
+
+.amb-card-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px 16px;
+  padding-bottom: 20px;
+  margin-bottom: 22px;
+  border-bottom: 1px solid #edf2f7;
+}
+
+.amb-card-header > div {
+  min-width: 0;
+  flex: 1 1 200px;
+}
+
+.amb-card-header h2 {
+  margin: 0 0 6px;
+  font-size: 1.28rem;
+  letter-spacing: -0.02em;
+  color: #1e293b;
+  text-align: left;
+}
+
+.amb-card-header p {
+  margin: 0;
+  color: #64748b;
+  font-size: 0.88rem;
+}
+
+.amb-header-icon {
+  color: #087f8c;
+  flex-shrink: 0;
+}
+
+/* Emergency Context Summary */
+.amb-emergency-summary {
+  display: grid;
+  gap: 11px;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 16px 18px;
+}
+
+.amb-summary-row {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 4px 12px;
+  font-size: 0.88rem;
+  min-width: 0;
+}
+
+.amb-summary-label {
+  color: #64748b;
+  font-weight: 550;
+}
+
+.amb-summary-value {
+  color: #1e293b;
+  font-weight: 600;
+  text-align: right;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+  max-width: 100%;
+}
+
+.amb-code-tag {
+  font-family: ui-monospace, Consolas, monospace;
+  font-size: 0.82rem;
+  background: #e2e8f0;
+  padding: 3px 7px;
+  border-radius: 6px;
+  color: #0f172a;
+  overflow-wrap: anywhere;
+  word-break: break-all;
+  max-width: 100%;
+}
+
+.amb-priority-badge {
+  display: inline-block;
+  padding: 3px 9px;
+  border-radius: 6px;
+  font-size: 0.76rem;
+  font-weight: 750;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.amb-priority-badge.high {
+  background: #fee2e2;
+  color: #b42318;
+}
+
+.amb-priority-badge.medium {
+  background: #fef3c7;
+  color: #b45309;
+}
+
+.amb-priority-badge.low {
+  background: #e0f2fe;
+  color: #0369a1;
+}
+
+.amb-status-badge {
+  display: inline-block;
+  padding: 3px 9px;
+  border-radius: 6px;
+  background: #e2e8f0;
+  color: #334155;
+  font-size: 0.76rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+}
+
+.amb-emergency-selector-box label {
+  display: block;
+  font-size: 0.88rem;
+  font-weight: 650;
+  color: #334155;
+  margin-bottom: 8px;
+}
+
+.amb-select-input {
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+  min-height: 44px;
+  padding: 0 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+  font: inherit;
+  font-size: 0.9rem;
+  background: #ffffff;
+  outline: none;
+  text-overflow: ellipsis;
+}
+
+.amb-select-input:focus {
+  border-color: #087f8c;
+  box-shadow: 0 0 0 3px rgb(8 127 140 / 12%);
+}
+
+.amb-missing-request-warning {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  padding: 16px;
+  border: 1px dashed #f59e0b;
+  border-radius: 12px;
+  background: #fffbeb;
+  color: #92400e;
+}
+
+.amb-missing-request-warning svg {
+  flex-shrink: 0;
+  color: #d97706;
+}
+
+.amb-missing-request-warning strong {
+  display: block;
+  font-size: 0.92rem;
+  margin-bottom: 4px;
+}
+
+.amb-missing-request-warning p {
+  margin: 0 0 12px;
+  font-size: 0.85rem;
+  line-height: 1.5;
+  color: #78350f;
+}
+
+.amb-missing-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.amb-create-em-btn {
+  display: inline-flex;
+  align-items: center;
+  padding: 7px 14px;
+  border-radius: 8px;
+  background: #b42318;
+  color: #ffffff;
+  font-size: 0.84rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.amb-call-112-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 14px;
+  border-radius: 8px;
+  border: 1px solid #f59e0b;
+  background: #ffffff;
+  color: #b45309;
+  font-size: 0.84rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+/* Vehicles Filter & Tools */
+.amb-refresh-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  background: #ffffff;
+  color: #475569;
+  font-size: 0.82rem;
+  font-weight: 650;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.amb-refresh-btn:hover:not(:disabled) {
+  border-color: #087f8c;
+  color: #087f8c;
+}
+
+.amb-refresh-btn:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}
+
+.amb-spin {
+  animation: ambSpin 0.9s linear infinite;
+}
+
+@keyframes ambSpin {
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+.amb-filter-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding-bottom: 4px;
+  margin-bottom: 16px;
+  min-width: 0;
+  max-width: 100%;
+}
+
+.amb-filter-chip {
+  padding: 6px 14px;
+  border: 1px solid #e2e8f0;
+  border-radius: 20px;
+  background: #f8fafc;
+  color: #475569;
+  font-size: 0.82rem;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+  max-width: 100%;
+  transition: all 0.15s ease;
+}
+
+.amb-filter-chip.active {
+  background: #087f8c;
+  border-color: #087f8c;
+  color: #ffffff;
+}
+
+/* Vehicle Cards Grid */
+.amb-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 14px;
+  margin-bottom: 24px;
+  min-width: 0;
+}
+
+.amb-vehicle-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  padding: 18px 20px;
+  border: 1.5px solid #e2e8f0;
+  border-radius: 14px;
+  background: #ffffff;
+  cursor: pointer;
+  transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+  position: relative;
+  min-width: 0;
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
+.amb-vehicle-card:hover {
+  border-color: #94d3d9;
+  box-shadow: 0 4px 14px rgb(8 127 140 / 8%);
+  transform: translateY(-1px);
+}
+
+.amb-vehicle-card.selected {
+  border-color: #087f8c;
+  background: #fbfefe;
+  box-shadow: 0 0 0 3px rgb(8 127 140 / 14%);
+}
+
+.amb-card-radio {
+  margin-top: 3px;
+  flex-shrink: 0;
+}
+
+.amb-radio-circle {
+  width: 20px;
+  height: 20px;
+  border: 2px solid #cbd5e1;
+  border-radius: 50%;
+  background: #ffffff;
+  transition: border-color 0.15s;
+}
+
+.amb-vehicle-card:hover .amb-radio-circle {
+  border-color: #087f8c;
+}
+
+.amb-radio-checked {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: #087f8c;
+  color: #ffffff;
+  display: grid;
+  place-items: center;
+  padding: 2px;
+}
+
+.amb-vehicle-body {
+  flex: 1;
+  min-width: 0;
+}
+
+.amb-vehicle-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  margin-bottom: 8px;
+  gap: 6px 10px;
+}
+
+.amb-badge-auto {
+  display: inline-block;
+  padding: 3px 8px;
+  border-radius: 6px;
+  background: #e0f2fe;
+  color: #0369a1;
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.05em;
+}
+
+.amb-reg-tag {
+  font-family: ui-monospace, Consolas, monospace;
+  font-size: 0.85rem;
+  font-weight: 750;
+  letter-spacing: 0.04em;
+  background: #f1f5f9;
+  color: #0f172a;
+  padding: 3px 9px;
+  border-radius: 6px;
+  border: 1px solid #e2e8f0;
+}
+
+.amb-status-pulse {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: #059669;
+}
+
+.amb-pulse-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #10b981;
+  box-shadow: 0 0 0 3px rgb(16 185 129 / 24%);
+  animation: ambPulse 2s infinite;
+}
+
+@keyframes ambPulse {
+  0% {
+    box-shadow: 0 0 0 0 rgb(16 185 129 / 60%);
+  }
+  70% {
+    box-shadow: 0 0 0 6px rgb(16 185 129 / 0%);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgb(16 185 129 / 0%);
+  }
+}
+
+.amb-type-title {
+  margin: 0 0 8px;
+  font-size: 1.05rem;
+  font-weight: 650;
+  color: #1e293b;
+  letter-spacing: -0.01em;
+  text-align: left;
+}
+
+.amb-vehicle-desc {
+  margin: 0;
+  font-size: 0.86rem;
+  color: #64748b;
+  line-height: 1.5;
+}
+
+.amb-meta-row {
+  display: flex;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 6px;
+  color: #475569;
+  font-size: 0.84rem;
+}
+
+.amb-meta-row span {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.amb-meta-icon {
+  color: #087f8c;
+  flex-shrink: 0;
+}
+
+.text-muted {
+  color: #94a3b8;
+}
+
+/* Loading & Empty States */
+.amb-loading-state,
+.amb-empty-state {
+  padding: 44px 20px;
+  text-align: center;
+}
+
+.amb-spinner {
+  width: 36px;
+  height: 36px;
+  margin: 0 auto 16px;
+  border: 3.5px solid #e2e8f0;
+  border-top-color: #087f8c;
+  border-radius: 50%;
+  animation: ambSpin 0.8s linear infinite;
+}
+
+.amb-empty-icon {
+  color: #f59e0b;
+  margin-bottom: 14px;
+}
+
+.amb-empty-state h3 {
+  margin: 0 0 8px;
+  font-size: 1.15rem;
+  color: #1e293b;
+}
+
+.amb-empty-state p {
+  max-width: 480px;
+  margin: 0 auto 20px;
+  color: #64748b;
+  font-size: 0.88rem;
+  line-height: 1.6;
+}
+
+.amb-emergency-direct-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 11px 22px;
+  border-radius: 10px;
+  background: #b42318;
+  color: #ffffff;
+  font-size: 0.94rem;
+  font-weight: 750;
+  text-decoration: none;
+  transition: background 0.15s, transform 0.15s;
+}
+
+.amb-emergency-direct-btn:hover {
+  background: #991b1b;
+  transform: translateY(-1px);
+}
+
+/* Booking Action Box */
+.amb-booking-action-box {
+  padding: 20px;
+  border-radius: 14px;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  margin-top: 24px;
+}
+
+.amb-action-info {
+  font-size: 0.88rem;
+  color: #475569;
+  margin-bottom: 14px;
+}
+
+.amb-action-info b {
+  color: #087f8c;
+}
+
+.amb-submit-booking-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  width: 100%;
+  min-height: 50px;
+  padding: 13px 20px;
+  border: none;
+  border-radius: 12px;
+  background: #b42318;
+  color: #ffffff;
+  font-size: 1rem;
+  font-weight: 750;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.15s;
+  box-shadow: 0 4px 12px rgb(180 35 24 / 20%);
+}
+
+.amb-submit-booking-btn:hover:not(:disabled) {
+  background: #991b1b;
+  transform: translateY(-1px);
+}
+
+.amb-submit-booking-btn:disabled {
+  background: #cbd5e1;
+  color: #64748b;
+  cursor: not-allowed;
+  box-shadow: none;
+  transform: none;
+}
+
+.amb-missing-note {
+  margin: 10px 0 0;
+  color: #b45309;
+  font-size: 0.8rem;
+  text-align: center;
+  font-weight: 600;
+}
+
+/* Right Column Sidebars */
+.amb-right-col {
+  display: grid;
+  gap: 20px;
+}
+
+.amb-side-card {
+  padding: 24px;
+}
+
+/* 112 Call Card */
+.amb-side-call-card {
+  border-color: #fecaca;
+  background: linear-gradient(145deg, #fffafa, #ffffff);
+  text-align: center;
+}
+
+.amb-side-call-icon {
+  display: grid;
+  width: 58px;
+  height: 58px;
+  margin: 0 auto 16px;
+  place-items: center;
+  border-radius: 50%;
+  background: #fee2e2;
+  color: #b42318;
+}
+
+.amb-side-call-card h3 {
+  margin: 0 0 8px;
+  font-size: 1.15rem;
+  color: #111827;
+}
+
+.amb-side-call-card p {
+  margin: 0 0 18px;
+  color: #64748b;
+  font-size: 0.88rem;
+  line-height: 1.6;
+}
+
+.amb-dial-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  width: 100%;
+  min-height: 48px;
+  border-radius: 11px;
+  background: #b42318;
+  color: #ffffff;
+  font-size: 1rem;
+  font-weight: 800;
+  text-decoration: none;
+  box-shadow: 0 4px 14px rgb(180 35 24 / 25%);
+  transition: background 0.15s, transform 0.15s;
+}
+
+.amb-dial-btn:hover {
+  background: #991b1b;
+  transform: translateY(-1px);
+}
+
+.amb-toll-free-note {
+  display: block;
+  margin-top: 10px;
+  font-size: 0.74rem;
+  color: #94a3b8;
+  line-height: 1.4;
+}
+
+/* Side Info / Steps Card */
+.amb-side-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
+.amb-side-header h3 {
+  margin: 0;
+  font-size: 1.05rem;
+  color: #1e293b;
+}
+
+.amb-accent-icon {
+  color: #087f8c;
+}
+
+.amb-steps-list {
+  padding-left: 20px;
+  margin: 0;
+  display: grid;
+  gap: 14px;
+}
+
+.amb-steps-list li strong {
+  display: block;
+  font-size: 0.88rem;
+  color: #1e293b;
+  margin-bottom: 2px;
+}
+
+.amb-steps-list li p {
+  margin: 0;
+  font-size: 0.82rem;
+  color: #64748b;
+  line-height: 1.5;
+}
+
+/* Safety Card */
+.amb-side-safety-card {
+  background: #f8fafc;
+}
+
+.amb-shield-icon {
+  color: #059669;
+}
+
+.amb-side-safety-card p {
+  margin: 0;
+  font-size: 0.84rem;
+  color: #64748b;
+  line-height: 1.6;
+}
+
+/* Responsive Breakpoints */
+@media (max-width: 900px) {
+  .amb-main-layout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .amb-right-col {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .amb-side-safety-card {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 600px) {
+  .amb-booking-page {
+    width: calc(100% - 24px);
+    padding-top: 16px;
+    padding-bottom: 44px;
+  }
+
+  .amb-top-bar {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .amb-top-actions {
+    width: 100%;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 8px;
+  }
+
+  .amb-top-track-link,
+  .amb-top-call-btn,
+  .amb-track-now-btn,
+  .amb-alert-call-btn,
+  .amb-refresh-btn {
+    width: 100%;
+    justify-content: center;
+    box-sizing: border-box;
+  }
+
+  .amb-hero {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 18px 16px;
+  }
+
+  .amb-card,
+  .amb-side-card {
+    padding: 16px;
+  }
+
+  .amb-emergency-summary {
+    padding: 12px;
+  }
+
+  .amb-summary-row {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 3px;
+  }
+
+  .amb-summary-value {
+    text-align: left;
+  }
+
+  .amb-missing-request-warning {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .amb-vehicle-card {
+    padding: 14px 12px;
+    gap: 10px;
+  }
+
+  .amb-submit-booking-btn {
+    font-size: 0.94rem;
+    padding: 12px 14px;
+  }
+
+  .amb-right-col {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .amb-side-safety-card {
+    grid-column: auto;
+  }
+}

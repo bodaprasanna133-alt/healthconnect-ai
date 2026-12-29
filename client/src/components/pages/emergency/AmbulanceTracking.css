@@ -1,0 +1,1103 @@
+/* Ambulance Tracking Page Styles */
+
+.amb-track-page {
+  width: min(1180px, calc(100% - 40px));
+  margin: 0 auto;
+  padding: 24px 0 64px;
+  color: #172b4d;
+  text-align: left;
+  box-sizing: border-box;
+}
+
+/* Top Navigation Bar */
+.amb-track-top-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 20px;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.amb-track-back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: #52647a;
+  font-size: 0.92rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: color 0.15s ease;
+}
+
+.amb-track-back-link:hover {
+  color: #087f8c;
+}
+
+.amb-top-badges {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.amb-socket-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 0.78rem;
+  font-weight: 750;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+}
+
+.amb-socket-pill.live {
+  background: #ecfdf5;
+  color: #059669;
+  border: 1px solid #a7f3d0;
+}
+
+.amb-socket-pill.fallback {
+  background: #fffbeb;
+  color: #d97706;
+  border: 1px solid #fde68a;
+}
+
+.amb-track-call-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 7px 14px;
+  border-radius: 8px;
+  background: #fee2e2;
+  color: #b42318;
+  font-size: 0.88rem;
+  font-weight: 650;
+  text-decoration: none;
+  border: 1px solid #fecaca;
+  transition: background 0.15s, transform 0.15s;
+}
+
+.amb-track-call-btn:hover {
+  background: #fca5a5;
+  transform: translateY(-1px);
+}
+
+/* Hero Section */
+.amb-track-hero {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 22px;
+  padding: 28px 32px;
+  margin-bottom: 24px;
+  border: 1px solid #cce8ea;
+  border-radius: 20px;
+  background: linear-gradient(130deg, #f0fbfb 0%, #ffffff 80%);
+  box-shadow: 0 4px 18px rgb(8 127 140 / 5%);
+}
+
+.amb-track-hero-icon {
+  display: grid;
+  flex-shrink: 0;
+  width: 64px;
+  height: 64px;
+  place-items: center;
+  border-radius: 18px;
+  background: #e3f5f5;
+  color: #087f8c;
+}
+
+.amb-track-hero-content {
+  flex: 1 1 240px;
+  min-width: 0;
+}
+
+.amb-track-hero-tag {
+  color: #087f8c;
+  font-size: 0.74rem;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+}
+
+.amb-track-hero h1 {
+  margin: 6px 0 8px;
+  font-size: clamp(1.65rem, 3.8vw, 2.2rem);
+  letter-spacing: -0.03em;
+  color: #111827;
+  text-align: left;
+}
+
+.amb-track-hero p {
+  max-width: 700px;
+  margin: 0;
+  color: #64748b;
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+.amb-track-refresh-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 9px 16px;
+  border: 1px solid #b7dadd;
+  border-radius: 10px;
+  background: #ffffff;
+  color: #087f8c;
+  font-weight: 700;
+  font-size: 0.86rem;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: all 0.15s ease;
+}
+
+.amb-track-refresh-btn:hover:not(:disabled) {
+  background: #f0fbfb;
+  border-color: #087f8c;
+}
+
+.amb-track-refresh-btn:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}
+
+.amb-track-spin {
+  animation: ambTrackSpin 0.9s linear infinite;
+}
+
+@keyframes ambTrackSpin {
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+/* Trip Switcher Bar */
+.amb-trips-switcher-bar {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 18px;
+  margin-bottom: 20px;
+  border-radius: 12px;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  flex-wrap: wrap;
+}
+
+.amb-switcher-label {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: #475569;
+}
+
+.amb-switcher-pills {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.amb-switcher-pill {
+  padding: 6px 14px;
+  border: 1px solid #cbd5e1;
+  border-radius: 20px;
+  background: #ffffff;
+  color: #475569;
+  font-size: 0.82rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.amb-switcher-pill.active {
+  background: #087f8c;
+  border-color: #087f8c;
+  color: #ffffff;
+}
+
+/* Alert Banners */
+.amb-track-error-banner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 16px 20px;
+  margin-bottom: 22px;
+  border-radius: 14px;
+  border: 1px solid #fecaca;
+  background: #fff1f2;
+  color: #991b1b;
+  flex-wrap: wrap;
+}
+
+.amb-track-error-content {
+  flex: 1 1 180px;
+  min-width: 0;
+}
+
+.amb-track-error-content strong {
+  display: block;
+  font-size: 0.94rem;
+  margin-bottom: 4px;
+}
+
+.amb-track-error-content p {
+  margin: 0;
+  font-size: 0.88rem;
+}
+
+.amb-track-error-call {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 14px;
+  border-radius: 8px;
+  background: #b42318;
+  color: #ffffff;
+  font-size: 0.85rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.amb-track-success-banner {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 18px;
+  margin-bottom: 22px;
+  border-radius: 12px;
+  border: 1px solid #a7f3d0;
+  background: #ecfdf5;
+  color: #065f46;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+/* Loading & Empty States */
+.amb-track-loading {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.amb-track-spinner {
+  width: 40px;
+  height: 40px;
+  margin: 0 auto 16px;
+  border: 3.5px solid #e2e8f0;
+  border-top-color: #087f8c;
+  border-radius: 50%;
+  animation: ambTrackSpin 0.8s linear infinite;
+}
+
+.amb-track-empty-state {
+  padding: 60px 24px;
+  text-align: center;
+  border: 1px solid #e2e8f0;
+  border-radius: 18px;
+  background: #ffffff;
+}
+
+.amb-empty-icon {
+  color: #d97706;
+  margin-bottom: 16px;
+}
+
+.amb-track-empty-state h2 {
+  margin: 0 0 10px;
+  font-size: 1.35rem;
+  color: #1e293b;
+}
+
+.amb-track-empty-state p {
+  max-width: 520px;
+  margin: 0 auto 24px;
+  color: #64748b;
+  font-size: 0.92rem;
+  line-height: 1.6;
+}
+
+.amb-empty-actions {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.amb-book-now-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 24px;
+  border-radius: 10px;
+  background: #087f8c;
+  color: #ffffff;
+  font-size: 0.95rem;
+  font-weight: 750;
+  text-decoration: none;
+}
+
+.amb-dial-112-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 24px;
+  border-radius: 10px;
+  background: #fee2e2;
+  color: #b42318;
+  border: 1px solid #fecaca;
+  font-size: 0.95rem;
+  font-weight: 750;
+  text-decoration: none;
+}
+
+/* Main Layout */
+.amb-track-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.7fr) minmax(0, 0.9fr);
+  align-items: start;
+  gap: 24px;
+}
+
+.amb-track-main-col,
+.amb-track-side-col {
+  min-width: 0;
+  max-width: 100%;
+}
+
+.amb-track-card,
+.amb-track-side-card {
+  border: 1px solid #e2e8f0;
+  border-radius: 18px;
+  background: #ffffff;
+  box-shadow: 0 4px 18px rgb(15 23 42 / 4%);
+  min-width: 0;
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
+.amb-track-card {
+  padding: 26px;
+  margin-bottom: 24px;
+}
+
+.amb-track-card-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px 16px;
+  padding-bottom: 20px;
+  margin-bottom: 22px;
+  border-bottom: 1px solid #edf2f7;
+}
+
+.amb-track-card-header > div {
+  min-width: 0;
+  flex: 1 1 200px;
+}
+
+.amb-track-card-header h2 {
+  margin: 0 0 6px;
+  font-size: 1.25rem;
+  color: #1e293b;
+  text-align: left;
+}
+
+.amb-track-card-header p {
+  margin: 0;
+  color: #64748b;
+  font-size: 0.88rem;
+}
+
+.amb-accent-icon {
+  color: #087f8c;
+  flex-shrink: 0;
+}
+
+.amb-track-status-pill {
+  padding: 5px 12px;
+  border-radius: 8px;
+  background: #e3f5f5;
+  color: #087f8c;
+  font-size: 0.8rem;
+  font-weight: 800;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+.amb-track-status-pill.completed {
+  background: #ecfdf5;
+  color: #059669;
+}
+
+.amb-track-status-pill.en_route {
+  background: #eff6ff;
+  color: #2563eb;
+}
+
+/* Timeline Stepper */
+.amb-track-stepper {
+  display: grid;
+  gap: 18px;
+  margin: 10px 0;
+}
+
+.amb-track-step {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  opacity: 0.4;
+  transition: opacity 0.2s;
+}
+
+.amb-track-step.completed,
+.amb-track-step.active {
+  opacity: 1;
+}
+
+.amb-step-indicator {
+  display: grid;
+  place-items: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  flex-shrink: 0;
+  color: #087f8c;
+}
+
+.amb-step-dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: #cbd5e1;
+}
+
+.amb-track-step.active .amb-step-dot {
+  background: #087f8c;
+  box-shadow: 0 0 0 4px rgb(8 127 140 / 25%);
+}
+
+.amb-step-text strong {
+  display: block;
+  font-size: 0.95rem;
+  color: #1e293b;
+}
+
+.amb-step-live-label {
+  display: inline-block;
+  margin-top: 4px;
+  padding: 2px 8px;
+  border-radius: 4px;
+  background: #e0f2fe;
+  color: #0369a1;
+  font-size: 0.72rem;
+  font-weight: 750;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+/* Leaflet Map Wrapper */
+.amb-map-wrapper {
+  position: relative;
+  width: 100%;
+  border-radius: 14px;
+  overflow: hidden;
+  border: 1px solid #cbd5e1;
+}
+
+.amb-leaflet-container {
+  width: 100%;
+  height: 380px;
+  background: #f1f5f9;
+}
+
+.amb-map-legend {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px 18px;
+  padding: 10px 16px;
+  background: #ffffff;
+  border-top: 1px solid #e2e8f0;
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: #475569;
+}
+
+.amb-legend-item {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.amb-legend-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+}
+
+.amb-dot-teal {
+  background: #087f8c;
+}
+
+.amb-dot-red {
+  background: #b42318;
+}
+
+/* No Coordinates State */
+.amb-map-no-coords {
+  padding: 50px 20px;
+  text-align: center;
+  background: #f8fafc;
+  border: 1.5px dashed #cbd5e1;
+  border-radius: 14px;
+}
+
+.amb-no-coords-icon {
+  display: grid;
+  width: 52px;
+  height: 52px;
+  margin: 0 auto 14px;
+  place-items: center;
+  border-radius: 50%;
+  background: #e2e8f0;
+  color: #64748b;
+}
+
+.amb-map-no-coords strong {
+  display: block;
+  font-size: 1.05rem;
+  color: #1e293b;
+  margin-bottom: 6px;
+}
+
+.amb-map-no-coords p {
+  max-width: 460px;
+  margin: 0 auto;
+  font-size: 0.88rem;
+  color: #64748b;
+  line-height: 1.6;
+}
+
+/* Custom Marker Styling */
+.custom-amb-map-marker {
+  position: relative;
+}
+
+.amb-marker-pin {
+  display: grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: #087f8c;
+  color: #ffffff;
+  box-shadow: 0 3px 10px rgb(0 0 0 / 25%);
+  border: 2px solid #ffffff;
+  z-index: 2;
+  position: relative;
+}
+
+.amb-marker-pulse {
+  position: absolute;
+  top: -6px;
+  left: -6px;
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  background: rgb(8 127 140 / 35%);
+  animation: ambMarkerPulse 2s infinite;
+  z-index: 1;
+}
+
+@keyframes ambMarkerPulse {
+  0% {
+    transform: scale(0.6);
+    opacity: 1;
+  }
+  100% {
+    transform: scale(1.4);
+    opacity: 0;
+  }
+}
+
+.custom-pat-map-marker {
+  position: relative;
+}
+
+.pat-marker-pin {
+  display: grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: #b42318;
+  color: #ffffff;
+  box-shadow: 0 3px 10px rgb(0 0 0 / 25%);
+  border: 2px solid #ffffff;
+}
+
+/* Details Grid */
+.amb-track-details-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  margin-bottom: 20px;
+}
+
+.amb-detail-box {
+  padding: 14px 16px;
+  border-radius: 12px;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  min-width: 0;
+}
+
+.amb-detail-label {
+  display: block;
+  font-size: 0.78rem;
+  color: #64748b;
+  margin-bottom: 4px;
+}
+
+.amb-detail-val {
+  font-size: 0.96rem;
+  font-weight: 650;
+  color: #1e293b;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+
+.amb-reg-highlight {
+  font-family: ui-monospace, Consolas, monospace;
+  color: #087f8c;
+}
+
+.amb-driver-call-panel {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 16px 20px;
+  border-radius: 12px;
+  border: 1px solid #d5dee8;
+  background: #fdfefe;
+  flex-wrap: wrap;
+}
+
+.amb-driver-call-info {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.amb-driver-call-info svg {
+  color: #087f8c;
+}
+
+.amb-driver-call-info strong {
+  display: block;
+  font-size: 0.92rem;
+  color: #1e293b;
+}
+
+.amb-driver-call-info p {
+  margin: 0;
+  font-size: 0.82rem;
+  color: #64748b;
+}
+
+.amb-driver-call-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 18px;
+  border-radius: 9px;
+  background: #087f8c;
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 0.88rem;
+  text-decoration: none;
+}
+
+.amb-driver-call-btn:hover {
+  background: #066772;
+}
+
+/* Driver Operational Controls */
+.amb-driver-controls-card {
+  border-color: #bae6fd;
+  background: #f0f9ff;
+}
+
+.amb-actions-subtitle {
+  display: block;
+  font-size: 0.84rem;
+  font-weight: 750;
+  color: #0369a1;
+  margin-bottom: 10px;
+}
+
+.amb-status-btn-group {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 22px;
+}
+
+.amb-ctrl-status-btn {
+  padding: 8px 16px;
+  border: 1px solid #bae6fd;
+  border-radius: 8px;
+  background: #ffffff;
+  color: #0369a1;
+  font-size: 0.84rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.amb-ctrl-status-btn:hover:not(:disabled) {
+  background: #0284c7;
+  color: #ffffff;
+  border-color: #0284c7;
+}
+
+.amb-ctrl-status-btn.current {
+  background: #0284c7;
+  color: #ffffff;
+  border-color: #0284c7;
+}
+
+.amb-ctrl-status-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.amb-geo-broadcast-row {
+  margin-bottom: 14px;
+}
+
+.amb-geo-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 18px;
+  border: none;
+  border-radius: 8px;
+  background: #0284c7;
+  color: #ffffff;
+  font-size: 0.88rem;
+  font-weight: 750;
+  cursor: pointer;
+}
+
+.amb-geo-btn:hover:not(:disabled) {
+  background: #0369a1;
+}
+
+.amb-manual-coord-form {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.amb-coord-input {
+  flex: 1 1 130px;
+  min-width: 0;
+  width: 100%;
+  box-sizing: border-box;
+  min-height: 40px;
+  padding: 0 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  font: inherit;
+  font-size: 0.86rem;
+  background: #ffffff;
+  outline: none;
+}
+
+.amb-coord-submit-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 9px 18px;
+  border: none;
+  border-radius: 8px;
+  background: #0f172a;
+  color: #ffffff;
+  font-size: 0.86rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+/* Sidebar Column */
+.amb-track-side-col {
+  display: grid;
+  gap: 20px;
+}
+
+.amb-track-side-card {
+  padding: 24px;
+}
+
+.amb-track-call-card {
+  border-color: #fecaca;
+  background: linear-gradient(145deg, #fffafa, #ffffff);
+  text-align: center;
+}
+
+.amb-track-call-card svg {
+  color: #b42318;
+  margin-bottom: 12px;
+}
+
+.amb-track-call-card h3 {
+  margin: 0 0 8px;
+  font-size: 1.15rem;
+}
+
+.amb-track-call-card p {
+  margin: 0 0 16px;
+  color: #64748b;
+  font-size: 0.86rem;
+  line-height: 1.6;
+}
+
+.amb-track-dial-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 100%;
+  min-height: 46px;
+  border-radius: 10px;
+  background: #b42318;
+  color: #ffffff;
+  font-weight: 750;
+  text-decoration: none;
+}
+
+.amb-side-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
+.amb-side-header h3 {
+  margin: 0;
+  font-size: 1.05rem;
+}
+
+.amb-warning-icon {
+  color: #d97706;
+}
+
+.amb-track-hospital-card strong {
+  display: block;
+  font-size: 0.95rem;
+  color: #1e293b;
+  margin-bottom: 4px;
+}
+
+.amb-hospital-addr {
+  margin: 0 0 10px;
+  color: #64748b;
+  font-size: 0.84rem;
+  line-height: 1.5;
+}
+
+.amb-hospital-phone-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: #087f8c;
+  font-size: 0.84rem;
+  font-weight: 650;
+  text-decoration: none;
+}
+
+.amb-priority-tag {
+  display: inline-block;
+  padding: 2px 8px;
+  border-radius: 4px;
+  font-size: 0.74rem;
+  font-weight: 750;
+  text-transform: uppercase;
+}
+
+.amb-priority-tag.high {
+  background: #fee2e2;
+  color: #b42318;
+}
+
+.amb-priority-tag.medium {
+  background: #fef3c7;
+  color: #b45309;
+}
+
+.amb-priority-tag.low {
+  background: #e0f2fe;
+  color: #0369a1;
+}
+
+.amb-meta-list {
+  display: grid;
+  gap: 10px;
+}
+
+.amb-meta-list > div {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 8px;
+  font-size: 0.84rem;
+}
+
+.amb-meta-lbl {
+  color: #64748b;
+}
+
+.amb-meta-val {
+  color: #1e293b;
+  font-weight: 600;
+}
+
+.amb-code-val {
+  font-family: ui-monospace, Consolas, monospace;
+  font-size: 0.78rem;
+  background: #f1f5f9;
+  padding: 2px 6px;
+  border-radius: 4px;
+}
+
+/* Prototype Disclaimer Banner */
+.amb-prototype-disclaimer {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 20px;
+  margin-bottom: 20px;
+  background: #fef9c3;
+  border: 1px solid #fde047;
+  border-radius: 14px;
+  color: #854d0e;
+  font-size: 0.88rem;
+  line-height: 1.5;
+}
+
+/* Stale Signal Banner */
+.amb-track-stale-banner {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 14px 20px;
+  margin-bottom: 20px;
+  background: #fffbeb;
+  border: 1.5px solid #fcd34d;
+  border-radius: 14px;
+  color: #92400e;
+}
+
+.amb-track-stale-content strong {
+  display: block;
+  font-size: 0.92rem;
+  margin-bottom: 2px;
+  color: #78350f;
+}
+
+.amb-track-stale-content p {
+  margin: 0;
+  font-size: 0.84rem;
+  line-height: 1.45;
+}
+
+.amb-ctrl-status-btn.active-advance {
+  background: #087f8c;
+  color: #ffffff;
+  border-color: #087f8c;
+  font-weight: 750;
+}
+
+.amb-ctrl-status-btn.active-advance:hover {
+  background: #066670;
+}
+
+.amb-ctrl-status-btn.cancel {
+  background: #ffffff;
+  color: #dc2626;
+  border-color: #fca5a5;
+  font-weight: 700;
+}
+
+.amb-ctrl-status-btn.cancel:hover {
+  background: #fee2e2;
+}
+
+.amb-trip-ended-lbl {
+  font-size: 0.88rem;
+  font-weight: 650;
+  color: #64748b;
+  font-style: italic;
+}
+
+@media (max-width: 900px) {
+  .amb-track-layout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .amb-track-page {
+    width: calc(100% - 24px);
+    padding-top: 16px;
+    padding-bottom: 44px;
+  }
+
+  .amb-track-top-bar {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .amb-top-badges {
+    width: 100%;
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .amb-track-call-btn,
+  .amb-track-refresh-btn,
+  .amb-geo-btn,
+  .amb-coord-submit-btn,
+  .amb-driver-call-btn {
+    width: 100%;
+    justify-content: center;
+    box-sizing: border-box;
+  }
+
+  .amb-track-hero {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 18px 16px;
+  }
+
+  .amb-track-card,
+  .amb-track-side-card {
+    padding: 16px;
+  }
+
+  .amb-leaflet-container {
+    height: 290px !important;
+  }
+
+  .amb-track-details-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
